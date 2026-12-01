@@ -17,6 +17,7 @@ begint met een `GENERATED`-kopregel met de sha256 van de bron; een handbewerking
 | `fonts/OFL-*.txt` | SIL Open Font License 1.1 per font, worden byte-identiek meegekopieerd |
 | `footer/chief-footer.html` | sjabloon van de gedeelde Chief-footer (placeholders `@@LINE@@ @@LINKS@@ @@NAME@@ @@YEAR@@ @@CONTACT@@`). De per-site inhoud (naam, site-regel, links, contact) staat in de privé sync-config, niet hier |
 | `footer/chief-footer.css` | footer-stijl, enkel `var(--chief-*)`; verborgen in full screen en print |
+| `social/facebook/fb_profile_720.png`, `social/facebook/fb_cover_1640x624.png` | profielfoto (720×720, hub-merkteken) en omslag (1640×624, wordmark + tagline + www.chiefke.com) van de Facebook-pagina Chiefke. Gegenereerd met de privé icon- en og-engine (kleuren uit `chief-tokens.css`), niet met de hand bewerken; niet naar sites gesynchroniseerd |
 
 ## Beslissingen (2026-11-11)
 - Accent `--chief-accent: #f7931a` (8.62 : 1 op `#0a0a0a`).
