@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "en",
-  "built": "2026-11-18",
+  "built": "2026-12-02",
   "builder": "built with the Chief toolbox from the listed sources",
   "sources": [
     {
@@ -61,11 +61,23 @@
     "15": 3192
   },
   "levels": null,
-  "levels_reason": "botniveaus komen in de bots-ronde",
+  "levels_reason": "botniveaus staan in de spelcode (vocab_top per level, op de rang van bot_rank.txt)",
   "outputs": {
+    "LICENSE-FREQ.txt": {
+      "sha256": "8b6199a8ba8311babf9d4ef3edf1062e0440ce2b8a437ab3ddaa8e9ffa706f77",
+      "bytes": 839
+    },
     "LICENSE-SOURCE.txt": {
       "sha256": "1de9c5fb0472fc6a61874d1a1ed4569047df760ee38c119c046a50762fe8b9ba",
       "bytes": 226
+    },
+    "bot_exclude.txt": {
+      "sha256": "ba92c58750ebf69698e51f0a632e0335da2f7253564117046590c95e9c73944b",
+      "bytes": 203
+    },
+    "bot_rank.txt": {
+      "sha256": "0b7e6aab8dbf54c3bb13863fef86a9f283adea4d97d141726a2d9570ec4fa566",
+      "bytes": 273451
     },
     "letterfreq.json": {
       "sha256": "108697b4c4102a16aeb3520315655ea65c3741acf67d3f514b611b7d1879147c",
@@ -75,5 +87,32 @@
       "sha256": "0d6d47327b05142362f52844113497d0439bd0a7fc8d0bc33ee40ecff0216ac1",
       "bytes": 1666092
     }
+  },
+  "bot_rank": {
+    "source": {
+      "name": "FrequencyWords (hermitdave/FrequencyWords)",
+      "corpus": "OpenSubtitles 2018",
+      "license": "CC BY-SA 4.0 (content), MIT (code)",
+      "file": "en_50k.txt",
+      "sha256": "5351ff405b1126ef555791dd4d9798a48e3e9a501a9fc481a9da957752cfb458",
+      "bytes": 622749
+    },
+    "words": 32512,
+    "sha256": "0b7e6aab8dbf54c3bb13863fef86a9f283adea4d97d141726a2d9570ec4fa566",
+    "counts": {
+      "source": 50000,
+      "rejected": {
+        "normalize_fail": 3137,
+        "not_in_words": 14285,
+        "brand_name": 2,
+        "duplicate": 64
+      },
+      "final": 32512
+    }
+  },
+  "bot_exclude": {
+    "words": 5,
+    "in_words": 3,
+    "sha256": "ba92c58750ebf69698e51f0a632e0335da2f7253564117046590c95e9c73944b"
   }
 }

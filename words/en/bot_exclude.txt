@@ -1,0 +1,7 @@
+# Bot exclude list: words a bot never plays, whatever their rank (validation still accepts them).
+# One word per line, A-Z, sorted. Maintained by hand; rerun the freq step after a change.
+AA
+OE
+QI
+XU
+ZA

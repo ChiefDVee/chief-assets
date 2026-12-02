@@ -1,0 +1,14 @@
+bot_rank.txt (en) - word frequency rank for the bots of the Chief letter games
+
+Source : FrequencyWords by Hermit Dave (github.com/hermitdave/FrequencyWords), file en_50k.txt,
+         generated from the OpenSubtitles 2018 corpus (opus.nlpl.eu/OpenSubtitles2018.php).
+Licence: content CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), code MIT.
+         Source README states:
+  MIT License for code.
+  CC-by-sa-4.0 for content.
+sha256 : 5351ff405b1126ef555791dd4d9798a48e3e9a501a9fc481a9da957752cfb458
+
+bot_rank.txt is an adapted work (derived from the source above) and is licensed under CC BY-SA 4.0.
+Changes: counts removed (rank order only), words normalised to A-Z upper case with the rules of words.txt,
+kept only when they are in words.txt of this language, deduplicated (highest rank wins), a few trademarks
+removed.

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "nl",
-  "built": "2026-11-18",
+  "built": "2026-12-02",
   "builder": "built with the Chief toolbox from the listed sources",
   "sources": [
     {
@@ -164,8 +164,12 @@
     "15": 21879
   },
   "levels": null,
-  "levels_reason": "botniveaus komen in de bots-ronde",
+  "levels_reason": "botniveaus staan in de spelcode (vocab_top per level, op de rang van bot_rank.txt)",
   "outputs": {
+    "LICENSE-FREQ.txt": {
+      "sha256": "341497b178adfc912cddb0041e53b6a23213269778fe0ef6bc2e75c2985971d0",
+      "bytes": 839
+    },
     "LICENSE-SOURCE.txt": {
       "sha256": "4633afec7da0033afad9271d3d4e2d5e531c255339517d65ffe15fbf6e4292d8",
       "bytes": 25775
@@ -173,6 +177,14 @@
     "README-SOURCE.txt": {
       "sha256": "90bea62f1ae6453e3743ecd0932e568df5321d5c27c81a817b535efb0e30816a",
       "bytes": 12526
+    },
+    "bot_exclude.txt": {
+      "sha256": "6d6ebbede37c6b850a118d356fc9027308bd64a57858bc510897f1986e003be1",
+      "bytes": 203
+    },
+    "bot_rank.txt": {
+      "sha256": "257c13f2fa4e3dd3330fbd3bf41e3d2fda1981b6e2ea360c86ccac9b96795695",
+      "bytes": 332503
     },
     "letterfreq.json": {
       "sha256": "f317a3f21ef986262b350700e603150d55a27d424d8c2828e9c6443e2c1da73e",
@@ -182,5 +194,32 @@
       "sha256": "181b1e3afe4061ba9b7136810e5946ef632d52f47a1ca13e792e80a7cf8c7e5f",
       "bytes": 3478055
     }
+  },
+  "bot_rank": {
+    "source": {
+      "name": "FrequencyWords (hermitdave/FrequencyWords)",
+      "corpus": "OpenSubtitles 2018",
+      "license": "CC BY-SA 4.0 (content), MIT (code)",
+      "file": "nl_50k.txt",
+      "sha256": "099bd0c27b514d54284360ad9ce2b4ef7b6903b22e848b67ab10f6aa2adb4baa",
+      "bytes": 650762
+    },
+    "words": 35524,
+    "sha256": "257c13f2fa4e3dd3330fbd3bf41e3d2fda1981b6e2ea360c86ccac9b96795695",
+    "counts": {
+      "source": 50000,
+      "rejected": {
+        "normalize_fail": 1473,
+        "not_in_words": 12831,
+        "brand_name": 1,
+        "duplicate": 171
+      },
+      "final": 35524
+    }
+  },
+  "bot_exclude": {
+    "words": 5,
+    "in_words": 5,
+    "sha256": "6d6ebbede37c6b850a118d356fc9027308bd64a57858bc510897f1986e003be1"
   }
 }
