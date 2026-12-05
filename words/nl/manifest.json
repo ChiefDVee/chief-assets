@@ -41,7 +41,8 @@
     "3. U+0133/U+0132 (the ij digraph) becomes IJ. Then Unicode NFKD, combining marks removed (an accented e becomes E, a diaeresis disappears), then upper case.",
     "4. Anything other than A-Z after step 3 is dropped (reason not_a_z).",
     "5. Length 2-15 letters.",
-    "6. Deduplicated after normalisation (reason duplicate), sorted, LF line endings, final newline."
+    "6. Deduplicated after normalisation (reason duplicate), sorted, LF line endings, final newline.",
+    "7. Words in chief_reject.txt are removed (reason chief_reject) and words in chief_accept.txt are added, by the maintainer's judgement."
   ],
   "counts": {
     "source": 413937,
@@ -57,9 +58,11 @@
       "punctuation": 8,
       "too_short": 29,
       "too_long": 48976,
-      "duplicate": 360
+      "duplicate": 360,
+      "chief_reject": 518
     },
-    "final": 299951
+    "chief_accept": 30,
+    "final": 299463
   },
   "rejected_examples": {
     "acronym": [
@@ -145,11 +148,18 @@
       "alléén",
       "allemáál",
       "álles"
+    ],
+    "chief_reject": [
+      "AA",
+      "AAD",
+      "AAT",
+      "AB",
+      "ABA"
     ]
   },
   "by_length": {
-    "2": 145,
-    "3": 1012,
+    "2": 58,
+    "3": 611,
     "4": 2814,
     "5": 5597,
     "6": 11527,
@@ -179,24 +189,32 @@
       "bytes": 12526
     },
     "bot_exclude.txt": {
-      "sha256": "57e2ac2242b307846b597daf581b74a7732cc69b98cfc941d8f3c9e1f3d56c83",
-      "bytes": 329
+      "sha256": "c593a33eb4b65001694b01377713643fb0050bff2cf22936fcce2e9dc37b7fa9",
+      "bytes": 188
     },
     "bot_rank.txt": {
-      "sha256": "257c13f2fa4e3dd3330fbd3bf41e3d2fda1981b6e2ea360c86ccac9b96795695",
-      "bytes": 332503
+      "sha256": "9642062687ba8860abba412aad98db3d06b3767f68bc11e63f9714eb423ffbfd",
+      "bytes": 331430
     },
     "bot_short.txt": {
-      "sha256": "7c73be6c4b92496f332e9f55e01eb7bea7d38f2719fe76dada1e6b5e603e64e4",
-      "bytes": 569
+      "sha256": "c6aa3d1db5bf6393a52d8f9ace9d5b06f73fa5051ea936abc455547f6feaee17",
+      "bytes": 2915
+    },
+    "chief_accept.txt": {
+      "sha256": "5f36d02651e2f560bcb452269e2b52c6ea6bac4e973f0adaecc6f4786d471192",
+      "bytes": 203
+    },
+    "chief_reject.txt": {
+      "sha256": "b1d30c69965479c03b708e7012a59c2063a07af7f11e70a2c568d7deee06b850",
+      "bytes": 2163
     },
     "letterfreq.json": {
-      "sha256": "f317a3f21ef986262b350700e603150d55a27d424d8c2828e9c6443e2c1da73e",
-      "bytes": 3199
+      "sha256": "f4cb6aad3afac144852f23be41f40a3061413430f71d432abc695e0501bdfcaa",
+      "bytes": 3197
     },
     "words.txt": {
-      "sha256": "181b1e3afe4061ba9b7136810e5946ef632d52f47a1ca13e792e80a7cf8c7e5f",
-      "bytes": 3478055
+      "sha256": "42ab609f1d980538ce23c3d5c82c0c788dd074ead450b3c9f82d80375c8e1048",
+      "bytes": 3476190
     }
   },
   "bot_rank": {
@@ -208,27 +226,27 @@
       "sha256": "099bd0c27b514d54284360ad9ce2b4ef7b6903b22e848b67ab10f6aa2adb4baa",
       "bytes": 650762
     },
-    "words": 35524,
-    "sha256": "257c13f2fa4e3dd3330fbd3bf41e3d2fda1981b6e2ea360c86ccac9b96795695",
+    "words": 35238,
+    "sha256": "9642062687ba8860abba412aad98db3d06b3767f68bc11e63f9714eb423ffbfd",
     "counts": {
       "source": 50000,
       "rejected": {
         "normalize_fail": 1473,
-        "not_in_words": 12831,
+        "not_in_words": 13118,
         "brand_name": 1,
-        "duplicate": 171
+        "duplicate": 170
       },
-      "final": 35524
+      "final": 35238
     }
   },
   "bot_exclude": {
-    "words": 37,
-    "in_words": 37,
-    "sha256": "57e2ac2242b307846b597daf581b74a7732cc69b98cfc941d8f3c9e1f3d56c83"
+    "words": 0,
+    "in_words": 0,
+    "sha256": "c593a33eb4b65001694b01377713643fb0050bff2cf22936fcce2e9dc37b7fa9"
   },
   "bot_short": {
-    "words": 79,
-    "in_words": 79,
-    "sha256": "7c73be6c4b92496f332e9f55e01eb7bea7d38f2719fe76dada1e6b5e603e64e4"
+    "words": 669,
+    "in_words": 669,
+    "sha256": "c6aa3d1db5bf6393a52d8f9ace9d5b06f73fa5051ea936abc455547f6feaee17"
   }
 }

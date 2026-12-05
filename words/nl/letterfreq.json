@@ -1,164 +1,164 @@
 {
   "lang": "nl",
-  "words": 299951,
-  "words_len2_8": 66781,
-  "letters_total": 3178104,
-  "letters_total_len2_8": 458408,
+  "words": 299463,
+  "words_len2_8": 66293,
+  "letters_total": 3176727,
+  "letters_total_len2_8": 457031,
   "letters": {
     "A": {
-      "count": 220701,
-      "words_with": 149295,
-      "share": 6.944,
-      "share_len2_8": 7.454
+      "count": 220568,
+      "words_with": 149173,
+      "share": 6.943,
+      "share_len2_8": 7.447
     },
     "B": {
-      "count": 67797,
-      "words_with": 62298,
-      "share": 2.133,
-      "share_len2_8": 2.346
+      "count": 67730,
+      "words_with": 62234,
+      "share": 2.132,
+      "share_len2_8": 2.338
     },
     "C": {
-      "count": 64139,
-      "words_with": 57579,
-      "share": 2.018,
-      "share_len2_8": 1.282
+      "count": 64084,
+      "words_with": 57525,
+      "share": 2.017,
+      "share_len2_8": 1.274
     },
     "D": {
-      "count": 136791,
-      "words_with": 115855,
+      "count": 136727,
+      "words_with": 115794,
       "share": 4.304,
-      "share_len2_8": 4.253
+      "share_len2_8": 4.252
     },
     "E": {
-      "count": 531815,
-      "words_with": 265689,
-      "share": 16.734,
-      "share_len2_8": 15.962
+      "count": 531731,
+      "words_with": 265609,
+      "share": 16.738,
+      "share_len2_8": 15.991
     },
     "F": {
-      "count": 39943,
-      "words_with": 36170,
-      "share": 1.257,
-      "share_len2_8": 1.521
+      "count": 39880,
+      "words_with": 36107,
+      "share": 1.255,
+      "share_len2_8": 1.512
     },
     "G": {
-      "count": 112143,
-      "words_with": 97355,
-      "share": 3.529,
-      "share_len2_8": 3.506
+      "count": 112088,
+      "words_with": 97301,
+      "share": 3.528,
+      "share_len2_8": 3.505
     },
     "H": {
-      "count": 61288,
-      "words_with": 57307,
+      "count": 61257,
+      "words_with": 57276,
       "share": 1.928,
-      "share_len2_8": 1.583
+      "share_len2_8": 1.581
     },
     "I": {
-      "count": 205229,
-      "words_with": 158480,
+      "count": 205151,
+      "words_with": 158404,
       "share": 6.458,
-      "share_len2_8": 5.912
+      "share_len2_8": 5.913
     },
     "J": {
-      "count": 43224,
-      "words_with": 41390,
+      "count": 43211,
+      "words_with": 41377,
       "share": 1.36,
-      "share_len2_8": 1.551
+      "share_len2_8": 1.552
     },
     "K": {
-      "count": 99242,
-      "words_with": 82644,
+      "count": 99209,
+      "words_with": 82610,
       "share": 3.123,
-      "share_len2_8": 3.683
+      "share_len2_8": 3.687
     },
     "L": {
-      "count": 150447,
-      "words_with": 128622,
+      "count": 150399,
+      "words_with": 128575,
       "share": 4.734,
-      "share_len2_8": 5.134
+      "share_len2_8": 5.139
     },
     "M": {
-      "count": 76314,
-      "words_with": 67326,
+      "count": 76258,
+      "words_with": 67273,
       "share": 2.401,
-      "share_len2_8": 2.614
+      "share_len2_8": 2.609
     },
     "N": {
-      "count": 244318,
-      "words_with": 177645,
-      "share": 7.688,
-      "share_len2_8": 6.764
+      "count": 244276,
+      "words_with": 177603,
+      "share": 7.69,
+      "share_len2_8": 6.776
     },
     "O": {
-      "count": 191580,
-      "words_with": 139060,
-      "share": 6.028,
-      "share_len2_8": 6.557
+      "count": 191466,
+      "words_with": 138948,
+      "share": 6.027,
+      "share_len2_8": 6.552
     },
     "P": {
-      "count": 80911,
-      "words_with": 70876,
-      "share": 2.546,
-      "share_len2_8": 3.062
+      "count": 80845,
+      "words_with": 70812,
+      "share": 2.545,
+      "share_len2_8": 3.057
     },
     "Q": {
-      "count": 794,
-      "words_with": 793,
+      "count": 790,
+      "words_with": 789,
       "share": 0.025,
       "share_len2_8": 0.04
     },
     "R": {
-      "count": 243201,
-      "words_with": 185124,
-      "share": 7.652,
-      "share_len2_8": 6.716
+      "count": 243153,
+      "words_with": 185077,
+      "share": 7.654,
+      "share_len2_8": 6.726
     },
     "S": {
-      "count": 187583,
-      "words_with": 146567,
-      "share": 5.902,
-      "share_len2_8": 5.709
+      "count": 187524,
+      "words_with": 146510,
+      "share": 5.903,
+      "share_len2_8": 5.713
     },
     "T": {
-      "count": 211070,
-      "words_with": 161845,
-      "share": 6.641,
-      "share_len2_8": 7.012
+      "count": 210995,
+      "words_with": 161770,
+      "share": 6.642,
+      "share_len2_8": 7.017
     },
     "U": {
-      "count": 83874,
-      "words_with": 72641,
-      "share": 2.639,
-      "share_len2_8": 2.903
+      "count": 83799,
+      "words_with": 72567,
+      "share": 2.638,
+      "share_len2_8": 2.895
     },
     "V": {
-      "count": 55201,
-      "words_with": 52180,
-      "share": 1.737,
-      "share_len2_8": 1.625
+      "count": 55156,
+      "words_with": 52137,
+      "share": 1.736,
+      "share_len2_8": 1.62
     },
     "W": {
-      "count": 36621,
-      "words_with": 35415,
+      "count": 36595,
+      "words_with": 35392,
       "share": 1.152,
-      "share_len2_8": 1.392
+      "share_len2_8": 1.391
     },
     "X": {
-      "count": 2919,
-      "words_with": 2911,
+      "count": 2907,
+      "words_with": 2899,
       "share": 0.092,
-      "share_len2_8": 0.125
+      "share_len2_8": 0.122
     },
     "Y": {
-      "count": 5041,
-      "words_with": 4967,
-      "share": 0.159,
-      "share_len2_8": 0.212
+      "count": 5024,
+      "words_with": 4950,
+      "share": 0.158,
+      "share_len2_8": 0.209
     },
     "Z": {
-      "count": 25918,
-      "words_with": 25139,
-      "share": 0.816,
+      "count": 25904,
+      "words_with": 25128,
+      "share": 0.815,
       "share_len2_8": 1.081
     }
   }

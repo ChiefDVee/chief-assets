@@ -26,13 +26,15 @@
     "3. U+0133/U+0132 (the ij digraph) becomes IJ. Then Unicode NFKD, combining marks removed (an accented e becomes E, a diaeresis disappears), then upper case.",
     "4. Anything other than A-Z after step 3 is dropped (reason not_a_z).",
     "5. Length 2-15 letters.",
-    "6. Deduplicated after normalisation (reason duplicate), sorted, LF line endings, final newline."
+    "6. Deduplicated after normalisation (reason duplicate), sorted, LF line endings, final newline.",
+    "7. Words in chief_reject.txt are removed (reason chief_reject) and words in chief_accept.txt are added, by the maintainer's judgement."
   ],
   "counts": {
     "source": 172823,
     "rejected": {
       "too_long": 4272
     },
+    "chief_accept": 0,
     "final": 168551
   },
   "rejected_examples": {
@@ -82,6 +84,14 @@
     "bot_short.txt": {
       "sha256": "113c2347248526d67508786f1251fcae316a4eea1d58ed6d35f3f5098a315b3b",
       "bytes": 572
+    },
+    "chief_accept.txt": {
+      "sha256": "d9f2775bd4dc5b4a55a5b9e257ba744e1fbf468ec2bc1f0f5c442a6823aedfcf",
+      "bytes": 83
+    },
+    "chief_reject.txt": {
+      "sha256": "bc862310fa95a59a36be2f49f801ba4cb8a858d34592f2539f1f5b232e7409a9",
+      "bytes": 66
     },
     "letterfreq.json": {
       "sha256": "108697b4c4102a16aeb3520315655ea65c3741acf67d3f514b611b7d1879147c",

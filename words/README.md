@@ -13,13 +13,15 @@ This folder is **not** covered by `tiles/LICENSE` (MIT). Each language folder ca
 
 ## Files per language
 
-- `words.txt`: the filtered list, one word per line, A-Z upper case, sorted, unique, LF, final newline.
+- `words.txt`: the filtered list, one word per line, A-Z upper case, sorted, unique, LF, final newline. Words in
+  `chief_reject.txt` are removed and words in `chief_accept.txt` are added by the maintainer's judgement.
 - `LICENSE-SOURCE.txt` (and for `nl/` also `README-SOURCE.txt`): the licence of the source.
 - `manifest.json`: source name, version and sha256 per source file, build date, the normalisation rules as text,
-  counts (source, dropped per reason with 5 examples each, final), words per length, sha256 of every output.
+  counts (source, dropped per reason with 5 examples each, `chief_accept` = words added by the maintainer, final),
+  words per length, sha256 of every output.
   `"levels": null`: the bot levels live in the game code (`vocab_top` per level, on the rank of `bot_rank.txt`).
   `bot_rank` / `bot_exclude` / `bot_short`: source file, sha256 and counts of the rank list (dropped per reason: `normalize_fail`,
-  `not_in_words`, `brand_name`, `duplicate`) and the size of the exclude list and the two-letter whitelist.
+  `not_in_words`, `brand_name`, `duplicate`) and the size of the exclude list and the short-word list.
 - `letterfreq.json`: per letter A-Z `count` (occurrences over all words), `words_with` (words containing the letter at
   least once), `share` (% of all letters, 3 decimals) and `share_len2_8` (the same over words of 2-8 letters, the words
   you actually play from a rack). Basis for our own tile distribution and point values.
@@ -30,9 +32,15 @@ This folder is **not** covered by `tiles/LICENSE` (MIT). Each language folder ca
   limit; people can still play every word of `words.txt`. Licence: `LICENSE-FREQ.txt` (CC BY-SA 4.0).
 - `bot_exclude.txt`: words a bot never plays whatever their rank (abbreviations, units, dictionary oddities), one per
   line, A-Z, sorted, `#` comments. Maintained by hand; seeded once.
-- `bot_short.txt`: the two-letter words a bot may play (a whitelist: any other two-letter word is never played by a
-  bot, whatever its rank; longer words are not affected; the exclude list and blocklist always win). One per line,
-  A-Z, sorted, `#` comments. Maintained by hand; seeded once.
+- `bot_short.txt`: the short-word list, words of 2 and 3 letters. Per length: when the file holds words of a length,
+  a bot only plays words of that length that are on the list (on every level, whatever their rank); other lengths are
+  not affected; the exclude list and blocklist always win. In `nl/` it holds two- and three-letter words and they are
+  the only valid ones for players too (`words.txt` follows it through `chief_reject.txt` / `chief_accept.txt`); `en/`
+  holds two-letter words only. One per line, A-Z, sorted, `#` comments. Maintained by hand; seeded once.
+- `chief_reject.txt`: words the maintainer does not accept as words; removed from `words.txt` (reason `chief_reject`),
+  so nobody can play them.
+- `chief_accept.txt`: words the maintainer accepts although the source does not list them; added to `words.txt`.
+  Both: one word per line, A-Z, 2-15 letters, unique, sorted within each `#` block. Maintained by hand; seeded empty.
 
 ## Normalisation (identical for every language)
 
@@ -44,6 +52,7 @@ This folder is **not** covered by `tiles/LICENSE` (MIT). Each language folder ca
 4. Anything other than A-Z after step 3 is dropped.
 5. Length 2-15 letters.
 6. Deduplicated after normalisation, sorted.
+7. Words in `chief_reject.txt` are removed and words in `chief_accept.txt` are added, by the maintainer's judgement.
 
 ## Rebuilding
 
