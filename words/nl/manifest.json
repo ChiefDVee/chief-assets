@@ -61,8 +61,8 @@
       "duplicate": 360,
       "chief_reject": 456
     },
-    "chief_accept": 30,
-    "final": 299525
+    "chief_accept": 0,
+    "final": 299495
   },
   "rejected_examples": {
     "acronym": [
@@ -159,7 +159,7 @@
   },
   "by_length": {
     "2": 58,
-    "3": 673,
+    "3": 643,
     "4": 2814,
     "5": 5597,
     "6": 11527,
@@ -193,28 +193,28 @@
       "bytes": 188
     },
     "bot_rank.txt": {
-      "sha256": "5d2984c2356999d2d6a3a4e069e81960aa33c2b3a1f04d5f6509b51b44e2d51f",
-      "bytes": 331678
+      "sha256": "67fa2fc397bd26d8ce1e00aa47218549d7956202812a222db97ea07b961eea1a",
+      "bytes": 331630
     },
     "bot_short.txt": {
-      "sha256": "8556d6f0e25b50f84a16b68feda7329e11e88d406746411af368cc3ba019d84c",
-      "bytes": 3163
+      "sha256": "825fc2fc4861875ea9defe5c10fea294844d41d8ccc7455ac02c4b67b72b4db9",
+      "bytes": 3043
     },
     "chief_accept.txt": {
-      "sha256": "5f36d02651e2f560bcb452269e2b52c6ea6bac4e973f0adaecc6f4786d471192",
-      "bytes": 203
+      "sha256": "d9f2775bd4dc5b4a55a5b9e257ba744e1fbf468ec2bc1f0f5c442a6823aedfcf",
+      "bytes": 83
     },
     "chief_reject.txt": {
       "sha256": "77f9707b4588946a11faad1373e6129e8cc2b136e8b54d67fefbd195598b5f93",
       "bytes": 1915
     },
     "letterfreq.json": {
-      "sha256": "6d15ffb6656670299e6823a09120ae5b8e8f9a6783b25f30a999e7a4f84efcf6",
-      "bytes": 3197
+      "sha256": "48f658680a25030b99593e0598b548e52c0ef60f1e6f904e80ea6ce3a1cca102",
+      "bytes": 3195
     },
     "words.txt": {
-      "sha256": "82b6481333da47bcf242ec6664e08032f79a5fdcc956206f4bc1e997e1cc7735",
-      "bytes": 3476438
+      "sha256": "32b7b14bc8b9b69e862aebd0113184d72ff2f745f995ac32b9f59e358565a3c4",
+      "bytes": 3476318
     }
   },
   "bot_rank": {
@@ -226,17 +226,17 @@
       "sha256": "099bd0c27b514d54284360ad9ce2b4ef7b6903b22e848b67ab10f6aa2adb4baa",
       "bytes": 650762
     },
-    "words": 35300,
-    "sha256": "5d2984c2356999d2d6a3a4e069e81960aa33c2b3a1f04d5f6509b51b44e2d51f",
+    "words": 35288,
+    "sha256": "67fa2fc397bd26d8ce1e00aa47218549d7956202812a222db97ea07b961eea1a",
     "counts": {
       "source": 50000,
       "rejected": {
         "normalize_fail": 1473,
-        "not_in_words": 13055,
+        "not_in_words": 13068,
         "brand_name": 1,
-        "duplicate": 171
+        "duplicate": 170
       },
-      "final": 35300
+      "final": 35288
     }
   },
   "bot_exclude": {
@@ -245,8 +245,8 @@
     "sha256": "c593a33eb4b65001694b01377713643fb0050bff2cf22936fcce2e9dc37b7fa9"
   },
   "bot_short": {
-    "words": 731,
-    "in_words": 731,
-    "sha256": "8556d6f0e25b50f84a16b68feda7329e11e88d406746411af368cc3ba019d84c"
+    "words": 701,
+    "in_words": 701,
+    "sha256": "825fc2fc4861875ea9defe5c10fea294844d41d8ccc7455ac02c4b67b72b4db9"
   }
 }
