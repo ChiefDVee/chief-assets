@@ -5,3 +5,6 @@ KG
 KM
 ML
 MM
+RES
+SE
+SO

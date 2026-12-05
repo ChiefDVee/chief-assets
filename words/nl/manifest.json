@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "nl",
-  "built": "2026-12-02",
+  "built": "2026-12-05",
   "builder": "built with the Chief toolbox from the listed sources",
   "sources": [
     {
@@ -179,12 +179,16 @@
       "bytes": 12526
     },
     "bot_exclude.txt": {
-      "sha256": "6d6ebbede37c6b850a118d356fc9027308bd64a57858bc510897f1986e003be1",
-      "bytes": 203
+      "sha256": "e0c6a1c8f3010b6b0d63faa3ab0478af6b55f815f1d0f083103207629f014899",
+      "bytes": 213
     },
     "bot_rank.txt": {
       "sha256": "257c13f2fa4e3dd3330fbd3bf41e3d2fda1981b6e2ea360c86ccac9b96795695",
       "bytes": 332503
+    },
+    "bot_short.txt": {
+      "sha256": "65e642a412a33f9619cf6023c7220fd397947cf2d1577aa40a9359c6da35cae4",
+      "bytes": 182
     },
     "letterfreq.json": {
       "sha256": "f317a3f21ef986262b350700e603150d55a27d424d8c2828e9c6443e2c1da73e",
@@ -218,8 +222,13 @@
     }
   },
   "bot_exclude": {
-    "words": 5,
-    "in_words": 5,
-    "sha256": "6d6ebbede37c6b850a118d356fc9027308bd64a57858bc510897f1986e003be1"
+    "words": 8,
+    "in_words": 8,
+    "sha256": "e0c6a1c8f3010b6b0d63faa3ab0478af6b55f815f1d0f083103207629f014899"
+  },
+  "bot_short": {
+    "words": 31,
+    "in_words": 31,
+    "sha256": "65e642a412a33f9619cf6023c7220fd397947cf2d1577aa40a9359c6da35cae4"
   }
 }

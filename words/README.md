@@ -18,8 +18,8 @@ This folder is **not** covered by `tiles/LICENSE` (MIT). Each language folder ca
 - `manifest.json`: source name, version and sha256 per source file, build date, the normalisation rules as text,
   counts (source, dropped per reason with 5 examples each, final), words per length, sha256 of every output.
   `"levels": null`: the bot levels live in the game code (`vocab_top` per level, on the rank of `bot_rank.txt`).
-  `bot_rank` / `bot_exclude`: source file, sha256 and counts of the rank list (dropped per reason: `normalize_fail`,
-  `not_in_words`, `brand_name`, `duplicate`) and the size of the exclude list.
+  `bot_rank` / `bot_exclude` / `bot_short`: source file, sha256 and counts of the rank list (dropped per reason: `normalize_fail`,
+  `not_in_words`, `brand_name`, `duplicate`) and the size of the exclude list and the two-letter whitelist.
 - `letterfreq.json`: per letter A-Z `count` (occurrences over all words), `words_with` (words containing the letter at
   least once), `share` (% of all letters, 3 decimals) and `share_len2_8` (the same over words of 2-8 letters, the words
   you actually play from a rack). Basis for our own tile distribution and point values.
@@ -30,6 +30,9 @@ This folder is **not** covered by `tiles/LICENSE` (MIT). Each language folder ca
   limit; people can still play every word of `words.txt`. Licence: `LICENSE-FREQ.txt` (CC BY-SA 4.0).
 - `bot_exclude.txt`: words a bot never plays whatever their rank (abbreviations, units, dictionary oddities), one per
   line, A-Z, sorted, `#` comments. Maintained by hand; seeded once.
+- `bot_short.txt`: the two-letter words a bot may play (a whitelist: any other two-letter word is never played by a
+  bot, whatever its rank; longer words are not affected; the exclude list and blocklist always win). One per line,
+  A-Z, sorted, `#` comments. Maintained by hand; seeded once.
 
 ## Normalisation (identical for every language)
 
