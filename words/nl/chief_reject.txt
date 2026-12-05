@@ -457,3 +457,11 @@ YUP
 ZOG
 ZZP
 ZZZ
+# via chief-wordlist.command word
+ANIMUS
+ASO
+HEBE
+HEROP
+KEGGE
+POKKIG
+YONI

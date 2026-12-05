@@ -33,7 +33,6 @@ ARK
 ARM
 ART
 AS
-ASO
 AST
 AT
 AU
