@@ -179,16 +179,16 @@
       "bytes": 12526
     },
     "bot_exclude.txt": {
-      "sha256": "e0c6a1c8f3010b6b0d63faa3ab0478af6b55f815f1d0f083103207629f014899",
-      "bytes": 213
+      "sha256": "57e2ac2242b307846b597daf581b74a7732cc69b98cfc941d8f3c9e1f3d56c83",
+      "bytes": 329
     },
     "bot_rank.txt": {
       "sha256": "257c13f2fa4e3dd3330fbd3bf41e3d2fda1981b6e2ea360c86ccac9b96795695",
       "bytes": 332503
     },
     "bot_short.txt": {
-      "sha256": "65e642a412a33f9619cf6023c7220fd397947cf2d1577aa40a9359c6da35cae4",
-      "bytes": 182
+      "sha256": "7c73be6c4b92496f332e9f55e01eb7bea7d38f2719fe76dada1e6b5e603e64e4",
+      "bytes": 569
     },
     "letterfreq.json": {
       "sha256": "f317a3f21ef986262b350700e603150d55a27d424d8c2828e9c6443e2c1da73e",
@@ -222,13 +222,13 @@
     }
   },
   "bot_exclude": {
-    "words": 8,
-    "in_words": 8,
-    "sha256": "e0c6a1c8f3010b6b0d63faa3ab0478af6b55f815f1d0f083103207629f014899"
+    "words": 37,
+    "in_words": 37,
+    "sha256": "57e2ac2242b307846b597daf581b74a7732cc69b98cfc941d8f3c9e1f3d56c83"
   },
   "bot_short": {
-    "words": 31,
-    "in_words": 31,
-    "sha256": "65e642a412a33f9619cf6023c7220fd397947cf2d1577aa40a9359c6da35cae4"
+    "words": 79,
+    "in_words": 79,
+    "sha256": "7c73be6c4b92496f332e9f55e01eb7bea7d38f2719fe76dada1e6b5e603e64e4"
   }
 }
