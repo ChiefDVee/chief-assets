@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "nl",
-  "built": "2026-12-05",
+  "built": "2026-12-06",
   "builder": "built with the Chief toolbox from the listed sources",
   "sources": [
     {
@@ -189,8 +189,8 @@
       "bytes": 12526
     },
     "bot_exclude.txt": {
-      "sha256": "c593a33eb4b65001694b01377713643fb0050bff2cf22936fcce2e9dc37b7fa9",
-      "bytes": 188
+      "sha256": "ca7a69d597cd8e7dd1df2ab8c54ff34c046467975915068b15f3b03eac8bc0c9",
+      "bytes": 220
     },
     "bot_rank.txt": {
       "sha256": "dfdee5c528285491bec4693ae795739aee1914166aace8c5987a04859a8fe7f9",
@@ -240,9 +240,9 @@
     }
   },
   "bot_exclude": {
-    "words": 0,
-    "in_words": 0,
-    "sha256": "c593a33eb4b65001694b01377713643fb0050bff2cf22936fcce2e9dc37b7fa9"
+    "words": 6,
+    "in_words": 6,
+    "sha256": "ca7a69d597cd8e7dd1df2ab8c54ff34c046467975915068b15f3b03eac8bc0c9"
   },
   "bot_short": {
     "words": 700,
