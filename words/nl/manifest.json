@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "nl",
-  "built": "2026-12-06",
+  "built": "2026-12-11",
   "builder": "built with the Chief toolbox from the listed sources",
   "sources": [
     {
@@ -59,10 +59,10 @@
       "too_short": 29,
       "too_long": 48976,
       "duplicate": 360,
-      "chief_reject": 554
+      "chief_reject": 544
     },
     "chief_accept": 0,
-    "final": 299397
+    "final": 299407
   },
   "rejected_examples": {
     "acronym": [
@@ -159,7 +159,7 @@
   },
   "by_length": {
     "2": 58,
-    "3": 642,
+    "3": 652,
     "4": 2763,
     "5": 5565,
     "6": 11517,
@@ -193,28 +193,28 @@
       "bytes": 220
     },
     "bot_rank.txt": {
-      "sha256": "fcd655299ec79b38335c5bd4b1993cb9e208c1ab48e33878560e6d7ffa2c239a",
-      "bytes": 331609
+      "sha256": "792f73da575c18ad5a9b045e28dd51311e0927ec280f787de22673716d87c07d",
+      "bytes": 331649
     },
     "bot_short.txt": {
-      "sha256": "4b65798a5c8a6880c77b0aaa7287a0769b41b9c80fecd5223e6aac95630aa30c",
-      "bytes": 3039
+      "sha256": "0708c22b50caba4d7075409097666ad3178f47f550a4cbef4f9fc284758ab52c",
+      "bytes": 3079
     },
     "chief_accept.txt": {
       "sha256": "d9f2775bd4dc5b4a55a5b9e257ba744e1fbf468ec2bc1f0f5c442a6823aedfcf",
       "bytes": 83
     },
     "chief_reject.txt": {
-      "sha256": "acb481225f35ff6e0954564fd3f71c37cf8e2e6df3eb39e4471cf333a5945454",
-      "bytes": 2504
+      "sha256": "6e68c643d18a1c3ad0e7fe3d73fc09e33c9c298d9ddedac384d7b3e8493616a1",
+      "bytes": 2464
     },
     "letterfreq.json": {
-      "sha256": "6aaca8c66c2d054dd5baa695a251127fccd2dc53be26a1daf8154a1961a09e02",
-      "bytes": 3196
+      "sha256": "750b09b0aedeb2236153b72de9415e3d0b9abcc8597f8f2dd8dfc78dc3d8a3ab",
+      "bytes": 3197
     },
     "words.txt": {
-      "sha256": "150644ee6bbd2ad0da3502d1dca111f7246062900a23e115a90ca00168ed9abd",
-      "bytes": 3475763
+      "sha256": "2e729aa5b38d94df444ef8e688ae215855a64692c7bbda6c15fb05843d14da33",
+      "bytes": 3475803
     }
   },
   "bot_rank": {
@@ -226,17 +226,17 @@
       "sha256": "099bd0c27b514d54284360ad9ce2b4ef7b6903b22e848b67ab10f6aa2adb4baa",
       "bytes": 650762
     },
-    "words": 35284,
-    "sha256": "fcd655299ec79b38335c5bd4b1993cb9e208c1ab48e33878560e6d7ffa2c239a",
+    "words": 35294,
+    "sha256": "792f73da575c18ad5a9b045e28dd51311e0927ec280f787de22673716d87c07d",
     "counts": {
       "source": 50000,
       "rejected": {
         "normalize_fail": 1473,
-        "not_in_words": 13072,
+        "not_in_words": 13062,
         "brand_name": 1,
         "duplicate": 170
       },
-      "final": 35284
+      "final": 35294
     }
   },
   "bot_exclude": {
@@ -245,8 +245,8 @@
     "sha256": "ca7a69d597cd8e7dd1df2ab8c54ff34c046467975915068b15f3b03eac8bc0c9"
   },
   "bot_short": {
-    "words": 700,
-    "in_words": 700,
-    "sha256": "4b65798a5c8a6880c77b0aaa7287a0769b41b9c80fecd5223e6aac95630aa30c"
+    "words": 710,
+    "in_words": 710,
+    "sha256": "0708c22b50caba4d7075409097666ad3178f47f550a4cbef4f9fc284758ab52c"
   }
 }
