@@ -22,6 +22,9 @@
 .chief-footer .cf-mono { font-family: var(--chief-font-mono); font-size: .95em; }
 .chief-footer .cf-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 var(--chief-space-4); }
 .chief-footer .cf-links a { display: inline-block; padding: var(--chief-space-1); font-size: .875rem; text-decoration: none; }
+/* vaste rijen (volgen, legal + contact): tikvlak op duimhoogte, ook als de rij op een gsm afbreekt */
+.chief-footer .cf-social a, .chief-footer .cf-legal a { display: inline-flex; align-items: center; gap: .25em; min-height: var(--chief-tap); white-space: nowrap; }
+.chief-footer .cf-social + .cf-legal { margin-top: calc(-1 * var(--chief-space-3)); }
 .chief-footer .cf-meta { font-size: .75rem; }
 .chief-footer .cf-grp { white-space: nowrap; }
 .chief-footer a { color: var(--chief-muted); border-radius: var(--chief-radius-sm); transition: color .15s ease; }
