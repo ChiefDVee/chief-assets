@@ -4,14 +4,17 @@
      PRIVACY/TERMS (optioneel, 2026-12-05) = href van de centrale privacy-/termspagina op chiefke.com (hub-basis van de site).
      Twee vaste rijen op elke pagina (2026-12-15): volgrij .cf-social = Facebook · YouTube · TikTok · X (Chiefke-kanalen), daaronder
      .cf-legal = Privacy · Terms · info@chiefke.com · Messenger. Enkel gewone tekstlinks; geen logo's, embeds of requests van derden.
+     Twee talen (2026-12-16): elke vertaalde tekst of link staat er twee keer, class cf-en en cf-nl (lang="nl"); chief-footer.css toont er
+     één volgens <html lang> (nl* = Nederlands, al de rest = Engels). Wat in beide talen gelijk is, staat er één keer.
+     Een aria-label kan niet via CSS wisselen: enkel labels die in beide talen werken. PRIVACY_NL/TERMS_NL = de NL-pagina's.
      Sites krijgen een gegenereerde kopie (statisch tussen CHIEF-FOOTER-markers, Flask als _chief_footer.html);
      nooit met de hand bewerken in een site-repo. Geen donatie-/tipknop. -->
 <footer class="chief-footer">
   <div class="cf-inner">
     @@LINE@@
     @@LINKS@@
-    <nav class="cf-links cf-social" aria-label="Follow Chiefke"><a href="https://www.facebook.com/playchiefgames" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@playchiefgames" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@playchiefgames" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/ChiefXBelgium" target="_blank" rel="noopener" aria-label="@ChiefXBelgium on X"><span aria-hidden="true">𝕏</span> @ChiefXBelgium</a></nav>
-    <nav class="cf-links cf-legal" aria-label="Legal and contact"><a href="@@PRIVACY@@">Privacy</a><a href="@@TERMS@@">Terms</a><a href="mailto:info@chiefke.com">info@chiefke.com</a><a href="https://m.me/playchiefgames" target="_blank" rel="noopener">Messenger</a></nav>
-    <p class="cf-meta"><span class="cf-grp">© @@YEAR@@ @@NAME@@@@CONTACT@@</span><span class="cf-sep" aria-hidden="true"> · </span><span class="cf-grp">Made in Belgium</span></p>
+    <nav class="cf-links cf-social" aria-label="Chiefke"><a href="https://www.facebook.com/playchiefgames" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@playchiefgames" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@playchiefgames" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/ChiefXBelgium" target="_blank" rel="noopener" aria-label="X: @ChiefXBelgium"><span aria-hidden="true">𝕏</span> @ChiefXBelgium</a></nav>
+    <nav class="cf-links cf-legal" aria-label="Privacy &amp; contact"><a class="cf-en" href="@@PRIVACY@@">Privacy</a><a class="cf-nl" lang="nl" href="@@PRIVACY_NL@@">Privacy</a><a class="cf-en" href="@@TERMS@@">Terms</a><a class="cf-nl" lang="nl" href="@@TERMS_NL@@">Voorwaarden</a><a href="mailto:info@chiefke.com">info@chiefke.com</a><a href="https://m.me/playchiefgames" target="_blank" rel="noopener">Messenger</a></nav>
+    <p class="cf-meta"><span class="cf-grp">© @@YEAR@@ @@NAME@@@@CONTACT@@</span><span class="cf-sep" aria-hidden="true"> · </span><span class="cf-grp"><span class="cf-en">Made in Belgium</span><span class="cf-nl" lang="nl">Gemaakt in België</span></span></p>
   </div>
 </footer>

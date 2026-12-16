@@ -32,6 +32,10 @@
 .chief-footer a:hover { color: var(--chief-text); text-decoration-color: currentColor; }
 .chief-footer a:focus-visible { color: var(--chief-text); outline: 2px solid var(--chief-accent); outline-offset: 2px; }
 .chief-footer a[aria-current="page"] { color: var(--chief-text); }
+/* Taal: beide talen staan in de HTML, <html lang> kiest. nl* = Nederlands, al de rest (ook geen lang) = Engels.
+   display: none, zodat ook een schermlezer er maar één leest. */
+html:not([lang^="nl"]) .chief-footer .cf-nl { display: none; }
+html[lang^="nl"] .chief-footer .cf-en { display: none; }
 @media (max-width: 520px) {
   .chief-footer .cf-grp { display: block; }
   .chief-footer .cf-sep { display: none; }
