@@ -59,10 +59,10 @@
       "too_short": 29,
       "too_long": 48976,
       "duplicate": 360,
-      "chief_reject": 1270
+      "chief_reject": 1368
     },
     "chief_accept": 0,
-    "final": 298681
+    "final": 298583
   },
   "rejected_examples": {
     "acronym": [
@@ -160,11 +160,11 @@
   "by_length": {
     "2": 58,
     "3": 652,
-    "4": 2507,
+    "4": 2506,
     "5": 5201,
     "6": 11411,
-    "7": 18807,
-    "8": 26875,
+    "7": 18742,
+    "8": 26843,
     "9": 34782,
     "10": 41107,
     "11": 40966,
@@ -205,16 +205,16 @@
       "bytes": 83
     },
     "chief_reject.txt": {
-      "sha256": "ef7324542245e8e3addb625fb9f58192518a53f8045803736d8cffe080fb4aec",
-      "bytes": 6670
+      "sha256": "1450db8bb3059073172cd776e1f75712d4bb6d46938866d294f7f6bf4b27b696",
+      "bytes": 7483
     },
     "letterfreq.json": {
-      "sha256": "0c9ebcdc70f796ed1c9a55401d321d80a16bf6626d5c820ffcaf2cda17469809",
-      "bytes": 3196
+      "sha256": "e50a9a796040c1fc2664d16b1cf7076e5cfdbd9b26c76e1a33d94b859d44bfb7",
+      "bytes": 3194
     },
     "words.txt": {
-      "sha256": "7ef9d2cd25224358649fb886d45b7d9ee6616b8577f8c2aef7b298a438bfde65",
-      "bytes": 3471597
+      "sha256": "cc1420b1b4422518ded4f565173594baacaafb900447df7e933e078baf97b712",
+      "bytes": 3470784
     }
   },
   "bot_rank": {
