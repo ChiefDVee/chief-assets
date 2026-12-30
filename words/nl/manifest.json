@@ -59,10 +59,10 @@
       "too_short": 29,
       "too_long": 48976,
       "duplicate": 360,
-      "chief_reject": 1121
+      "chief_reject": 1164
     },
     "chief_accept": 0,
-    "final": 298830
+    "final": 298787
   },
   "rejected_examples": {
     "acronym": [
@@ -161,7 +161,7 @@
     "2": 58,
     "3": 652,
     "4": 2507,
-    "5": 5244,
+    "5": 5201,
     "6": 11517,
     "7": 18807,
     "8": 26875,
@@ -193,8 +193,8 @@
       "bytes": 220
     },
     "bot_rank.txt": {
-      "sha256": "39d7cb76fe39e18adf0744384114fba53903bfcbc2b409b699fa15b992d7a929",
-      "bytes": 331188
+      "sha256": "fec4d5e15f63604555d1f3714cb99ee9966f549947cec63b193584997b6639d5",
+      "bytes": 331146
     },
     "bot_short.txt": {
       "sha256": "0708c22b50caba4d7075409097666ad3178f47f550a4cbef4f9fc284758ab52c",
@@ -205,16 +205,16 @@
       "bytes": 83
     },
     "chief_reject.txt": {
-      "sha256": "14aa7f88d1ebe60b36c511220b1c88855e792ebe1b3b5759730fe5bb6dae78a4",
-      "bytes": 5670
+      "sha256": "86a1d632dfc8983a0412a0079771e1460f0aace9e0b643983f0830420a23b413",
+      "bytes": 5928
     },
     "letterfreq.json": {
-      "sha256": "3d8d6ed63f3c6189201bbdb649224228bc981f1fbd8faf27c26495d6791b7cfd",
-      "bytes": 3193
+      "sha256": "3feb8fc2a8c4d41ddfa1d624faa1c15b0ce5b8523caa889564a70007276776a3",
+      "bytes": 3195
     },
     "words.txt": {
-      "sha256": "cf189be2eb443a9a190c467b870b4437b2709f10d1695ce752641213b196acaf",
-      "bytes": 3472597
+      "sha256": "b0ae9d50869c32106549766a268e089a071655dbc587f6360e3dbb8fbddfe4f2",
+      "bytes": 3472339
     }
   },
   "bot_rank": {
@@ -226,17 +226,17 @@
       "sha256": "099bd0c27b514d54284360ad9ce2b4ef7b6903b22e848b67ab10f6aa2adb4baa",
       "bytes": 650762
     },
-    "words": 35202,
-    "sha256": "39d7cb76fe39e18adf0744384114fba53903bfcbc2b409b699fa15b992d7a929",
+    "words": 35195,
+    "sha256": "fec4d5e15f63604555d1f3714cb99ee9966f549947cec63b193584997b6639d5",
     "counts": {
       "source": 50000,
       "rejected": {
         "normalize_fail": 1473,
-        "not_in_words": 13155,
+        "not_in_words": 13162,
         "brand_name": 1,
         "duplicate": 169
       },
-      "final": 35202
+      "final": 35195
     }
   },
   "bot_exclude": {
